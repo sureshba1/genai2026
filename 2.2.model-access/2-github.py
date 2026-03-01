@@ -4,7 +4,8 @@ from pydantic_ai import Agent
 load_dotenv(override=True)
 
 agent = Agent(
-    'github:openai/gpt-4o-mini',
+    #'github:openai/gpt-4o-mini',
+    "github:deepseek/DeepSeek-R1",
     instructions="You are a helpful assistant.",
 )
 
