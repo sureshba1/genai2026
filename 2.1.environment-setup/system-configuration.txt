@@ -9,3 +9,4 @@ Mid-range PC:
 In-class PC:
 	CPU and RAM: Intel Xeon processor E5-2620 v4 and 16GB of RAM
 	GPU: NVIDIA GeForce GTX 1070 with 8GB of VRAM
+	Disk: 2TB
